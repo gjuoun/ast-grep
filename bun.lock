@@ -1,0 +1,40 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "@gjuoun/ast-grep",
+      "optionalDependencies": {
+        "@gjuoun/ast-grep-darwin-arm64": "0.45.2",
+        "@gjuoun/ast-grep-darwin-x64": "0.45.2",
+        "@gjuoun/ast-grep-linux-arm64": "0.45.2",
+        "@gjuoun/ast-grep-linux-x64": "0.45.2",
+      },
+    },
+    "platform/ast-grep-darwin-arm64": {
+      "name": "@gjuoun/ast-grep-darwin-arm64",
+      "version": "0.45.2",
+    },
+    "platform/ast-grep-darwin-x64": {
+      "name": "@gjuoun/ast-grep-darwin-x64",
+      "version": "0.45.2",
+    },
+    "platform/ast-grep-linux-arm64": {
+      "name": "@gjuoun/ast-grep-linux-arm64",
+      "version": "0.45.2",
+    },
+    "platform/ast-grep-linux-x64": {
+      "name": "@gjuoun/ast-grep-linux-x64",
+      "version": "0.45.2",
+    },
+  },
+  "packages": {
+    "@gjuoun/ast-grep-darwin-arm64": ["@gjuoun/ast-grep-darwin-arm64@workspace:platform/ast-grep-darwin-arm64"],
+
+    "@gjuoun/ast-grep-darwin-x64": ["@gjuoun/ast-grep-darwin-x64@workspace:platform/ast-grep-darwin-x64"],
+
+    "@gjuoun/ast-grep-linux-arm64": ["@gjuoun/ast-grep-linux-arm64@workspace:platform/ast-grep-linux-arm64"],
+
+    "@gjuoun/ast-grep-linux-x64": ["@gjuoun/ast-grep-linux-x64@workspace:platform/ast-grep-linux-x64"],
+  }
+}

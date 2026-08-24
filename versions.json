@@ -1,0 +1,21 @@
+{
+  "astGrepVersion": "0.45.2",
+  "targets": {
+    "aarch64-apple-darwin": {
+      "sha256": "1fc21214234bf6f5a3f841d5b2493a4fc4b6087f69b055c9ad5f94f77c0ab76e",
+      "pkg": "ast-grep-darwin-arm64"
+    },
+    "x86_64-apple-darwin": {
+      "sha256": "037e5b4a9aed2ba03a2b4710e4fe3439d5d1154d1266d5e8f9f6df7452169181",
+      "pkg": "ast-grep-darwin-x64"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "sha256": "e67ee2f5928b4d77a472114edf6e227d90fefe22fa47e7a78db187c55d206564",
+      "pkg": "ast-grep-linux-arm64"
+    },
+    "x86_64-unknown-linux-gnu": {
+      "sha256": "67aff72dd2994bf152fcc3a8a09cf93b13193abe59f39393095167c729af2015",
+      "pkg": "ast-grep-linux-x64"
+    }
+  }
+}

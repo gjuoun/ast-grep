@@ -1,0 +1,4 @@
+node_modules/
+platform/*/bin/
+dist/
+*.tgz

@@ -1,0 +1,39 @@
+{
+  "name": "@gjuoun/ast-grep",
+  "version": "0.45.2",
+  "description": "npm binary distribution of ast-grep (ast-grep/ast-grep) v0.45.2, platform packages resolved via optionalDependencies",
+  "keywords": ["ast-grep", "sg", "ast", "search", "lint", "codemod", "cli", "binary", "rust"],
+  "author": {
+    "name": "Jun Guo",
+    "email": "gjuoun@gmail.com",
+    "url": "https://github.com/gjuoun"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gjuoun/ast-grep.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gjuoun/ast-grep/issues"
+  },
+  "homepage": "https://github.com/gjuoun/ast-grep#readme",
+  "main": "lib/index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "files": [
+    "lib",
+    "index.d.ts",
+    "versions.json"
+  ],
+  "workspaces": [
+    "platform/*"
+  ],
+  "optionalDependencies": {
+    "@gjuoun/ast-grep-darwin-arm64": "0.45.2",
+    "@gjuoun/ast-grep-darwin-x64": "0.45.2",
+    "@gjuoun/ast-grep-linux-arm64": "0.45.2",
+    "@gjuoun/ast-grep-linux-x64": "0.45.2"
+  }
+}

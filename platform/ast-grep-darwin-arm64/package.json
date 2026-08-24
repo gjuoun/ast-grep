@@ -1,0 +1,28 @@
+{
+  "name": "@gjuoun/ast-grep-darwin-arm64",
+  "version": "0.45.2",
+  "description": "ast-grep binary for darwin-arm64. Used by @gjuoun/ast-grep.",
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "files": [
+    "bin"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Jun Guo",
+    "email": "gjuoun@gmail.com",
+    "url": "https://github.com/gjuoun"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gjuoun/ast-grep.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gjuoun/ast-grep/issues"
+  },
+  "homepage": "https://github.com/gjuoun/ast-grep#readme"
+}
